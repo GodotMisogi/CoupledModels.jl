@@ -1,0 +1,6 @@
+/Manifest*.toml
+/scripts/Manifest*.toml
+/scripts/plots/
+_research
+.DS_Store
+/scripts/data/
